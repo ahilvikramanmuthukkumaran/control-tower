@@ -1,0 +1,11 @@
+port_id,name,region,latitude,longitude
+P01,Chennai,South,13.08,80.29
+P02,Mumbai,West,18.95,72.84
+P03,Visakhapatnam,East,17.69,83.22
+P04,Kolkata,East,22.57,88.36
+P05,Kochi,South,9.97,76.27
+P06,Mundra,West,22.84,69.72
+P07,Tuticorin,South,8.76,78.13
+P08,Haldia,East,22.03,88.06
+P09,Kandla,West,23.03,70.22
+P10,Paradip,East,20.32,86.61

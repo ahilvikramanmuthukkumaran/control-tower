@@ -1,0 +1,41 @@
+supplier_id,name,category,main_port_id,lead_time_days,unit_cost
+S01,Bright Nova Industries,Electronics,P01,17,85.46
+S02,Apex Works Industries,Electronics,P02,14,423.23
+S03,Global Peak Industries,Electronics,P09,24,448.45
+S04,Coastal Works Industries,Electronics,P06,16,309.81
+S05,Bright Peak Industries,Electronics,P06,27,81.3
+S06,Royal Peak Industries,Electronics,P06,26,152.55
+S07,Bright Trade Industries,Electronics,P02,14,493.35
+S08,Royal Axis Industries,Electronics,P06,12,439.92
+S09,Apex Nova Industries,Textiles,P03,7,324.11
+S10,Global Link Industries,Textiles,P04,10,290.36
+S11,Royal Trade Industries,Textiles,P08,12,123.53
+S12,Eastern Source Industries,Textiles,P01,17,171.48
+S13,Apex Axis Industries,Textiles,P04,25,359.67
+S14,Eastern Axis Industries,Textiles,P01,12,358.08
+S15,Delta Link Industries,Textiles,P01,29,399.2
+S16,Apex Source Industries,Textiles,P01,12,419.81
+S17,Royal Nova Industries,Auto Parts,P07,25,256.48
+S18,Prime Link Industries,Auto Parts,P03,13,112.83
+S19,Bright Axis Industries,Auto Parts,P01,28,302.62
+S20,Royal Source Industries,Auto Parts,P09,13,386.16
+S21,Eastern Trade Industries,Auto Parts,P01,18,454.02
+S22,Eastern Nova Industries,Auto Parts,P01,17,212.9
+S23,Prime Axis Industries,Auto Parts,P03,9,279.29
+S24,Eastern Link Industries,Auto Parts,P01,7,390.1
+S25,Bright Crest Industries,Food,P07,13,486.99
+S26,Prime Crest Industries,Food,P01,5,356.13
+S27,Delta Source Industries,Food,P02,8,356.77
+S28,Global Crest Industries,Food,P06,22,387.9
+S29,Delta Crest Industries,Food,P02,29,338.43
+S30,Royal Crest Industries,Food,P01,8,182.08
+S31,Apex Trade Industries,Food,P02,10,254.18
+S32,Bright Source Industries,Food,P02,28,444.13
+S33,Prime Works Industries,Chemicals,P02,9,218.26
+S34,Prime Nova Industries,Chemicals,P05,10,292.72
+S35,Royal Works Industries,Chemicals,P01,29,465.1
+S36,Apex Crest Industries,Chemicals,P09,5,319.53
+S37,Prime Peak Industries,Chemicals,P09,20,58.76
+S38,Delta Trade Industries,Chemicals,P02,16,445.42
+S39,Delta Nova Industries,Chemicals,P01,30,188.38
+S40,Apex Link Industries,Chemicals,P01,6,158.39
